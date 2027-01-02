@@ -26,7 +26,7 @@ pipeline {
                 sh '''
                 docker save ${IMAGE_NAME}:${IMAGE_TAG} -o /tmp/ecommerce-image.tar
                 sudo k3s ctr images import /tmp/ecommerce-image.tar
-                rm -f /tmp/ecommerce-image.tar
+                sudo rm -f /tmp/ecommerce-image.tar
                 '''
             }
         }
